@@ -1,6 +1,6 @@
-# API Documentation
+# ADACT Wiki
 
-Table of contents:
+### API Documentation
 * [NOTES](https://github.com/mujtahid-akon/ADACT/wiki/API-Documentation-:-NOTES)
 * Documentation
   - [`POST: /api/login`](https://github.com/mujtahid-akon/ADACT/wiki/POST:--api-login)
