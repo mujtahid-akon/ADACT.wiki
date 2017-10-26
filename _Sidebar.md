@@ -8,3 +8,4 @@
   - [`GET: /api/projects/status/{project_ids}`](https://github.com/mujtahid-akon/ADACT/wiki/GET:--api-projects-status-%7Bproject_ids%7D)
   - [`DELETE: /api/projects/delete/{project_ids}`](https://github.com/mujtahid-akon/ADACT/wiki/DELETE:--api-projects-delete-%7Bproject_ids%7D)
   - [`GET: /api/projects/result/{project_ids}`](https://github.com/mujtahid-akon/ADACT/wiki/GET:--api-projects-result-%7Bproject_ids%7D)
+  - [`POST: /api/projects/upload`](https://github.com/mujtahid-akon/ADACT/wiki/POST:--api-projects-upload)
