@@ -31,5 +31,6 @@ Upload zip file(s) to the server. The uploaded file(s) must fulfill the followin
 - `files[].data[]` : Array containing the FASTA sequence headers and IDs
     - `data[].header` : Header of the FASTA sequence, it is the actually data which is followed by the `>` in the FASTA files: it is essential that each FASTA sequence has some unique content in the header section, otherwise the sequences will be indistinguishable
     - `data[].id` : Unique ID of each of the FASTA sequence
+
 *NOTE: The user must store all of the data of the response as they are necessary during the creation of new projects.*
 
