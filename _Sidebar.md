@@ -4,8 +4,11 @@
 * [Introduction](./API-Documentation-:-Introduction)
 * Documentation
   - [`POST: /api/login`](./POST:--api-login)
-  - [`POST: /api/logout`](./DELETE:--api-logout)
+  - [`DELETE: /api/logout`](./DELETE:--api-logout)
   - [`GET: /api/projects/status/{project_ids}`](./GET:--api-projects-status-%7Bproject_ids%7D)
   - [`DELETE: /api/projects/delete/{project_ids}`](./DELETE:--api-projects-delete-%7Bproject_ids%7D)
   - [`GET: /api/projects/result/{project_ids}`](./GET:--api-projects-result-%7Bproject_ids%7D)
   - [`POST: /api/projects/upload`](./POST:--api-projects-upload)
+  - [`GET: /api/projects/{project_ids}`](./GET:--api-projects-%7Bproject_ids%7D)
+  - [`PUT: /api/projects/new`](./PUT:--api-projects-new)
+  - [`GET: /api/projects/details/{project_id}`](./GET:--api-projects-details-%7Bproject_id%7D)
