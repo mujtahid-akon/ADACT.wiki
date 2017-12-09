@@ -15,4 +15,6 @@ Download the results for the supplied project IDs
 - `500` : Failed to get results for some unknown reason
 
 #### _Output:_
-`projects.zip` returned on success (`200`), otherwise a JSON file is returned.
+`projects.zip` is supplied on success (`200`), otherwise a JSON file with `status` is returned.
+The `projects.zip` file contains a zip file for each of the projects, ie. if `24` be a project ID, the corresponding result file will be `project_24.zip`. Each of the project file contains `SpeciesRelation.txt`, `DistanceMatrix.txt`, `Neighbour tree.jpg`, `UPGMA tree.jpg` and `config.json`.
+> The file `config.json` has the standard format and can be imported easily.
