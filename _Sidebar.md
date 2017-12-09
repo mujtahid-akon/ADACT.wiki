@@ -1,7 +1,7 @@
 # ADACT Wiki
 
 ### API Documentation
-* [Introduction](../API-Documentation-:-Introduction)
+* [Introduction](/mujtahid-akon/ADACT/wiki/API-Documentation-:-Introduction)
 * Documentation
   - [`POST: /api/login`](https://github.com/mujtahid-akon/ADACT/wiki/POST:--api-login)
   - [`POST: /api/logout`](https://github.com/mujtahid-akon/ADACT/wiki/DELETE:--api-logout)
