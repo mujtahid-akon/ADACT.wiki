@@ -12,4 +12,5 @@
   - [`POST: /api/projects/upload`](./POST:--api-projects-upload)
   - [`GET: /api/projects/{project_ids}`](./GET:--api-projects-%7Bproject_ids%7D)
   - [`PUT: /api/projects/new`](./PUT:--api-projects-new)
+  - [`PATCH: /api/projects/edit/{project_id}`](./PATCH:--api-projects-edit-%7Bproject_id%7D)
   - [`GET: /api/projects/details/{project_id}`](./GET:--api-projects-details-%7Bproject_id%7D)
