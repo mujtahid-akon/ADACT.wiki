@@ -27,6 +27,7 @@ Get status of the pending projects or requested project IDs
 |           5            | Generating Distance Matrix...   |
 |           6            | Generating Phylogenetic Trees...|
 |           7            | Generating final results...     |
-|           8            | Project does not exist!         |
+|           8            | Project cancelled!              |
+|          404           | Project does not exist!         |
 
 > Unlike other outputs, status returns status for the non-existent project IDs too.
