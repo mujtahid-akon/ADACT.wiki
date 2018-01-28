@@ -11,7 +11,7 @@ Download the results for the supplied project IDs
 - `200` : The request was successful and a file named `projects.zip` is supplied
 - `400` : No project id is provided
 - `403` : Access forbidden (if not logged in)
-- `422` : One or more project IDs do not exists
+- `422` : One or more project IDs do not exists or weren't successfully executed
 - `500` : Failed to get results for some unknown reason
 
 #### _Output:_
