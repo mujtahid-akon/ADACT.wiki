@@ -28,7 +28,7 @@ The format of a single project (ie. JSON object) is like the following: (possibl
     - `data[].gin` : (`Integer`|`NULL`) GIN number for the given ACCN/GIN, use `NULL` for the `type` `file`.
     - `data[].short_name` : (`String`) Short name for the given sequence, the length can be up to 15 characters
 
-<table>
+<table id="dissimilarity_index">
 <caption>Table: Dissimilarity Index short forms and their meanings</caption>
 <thead>
     <tr>
