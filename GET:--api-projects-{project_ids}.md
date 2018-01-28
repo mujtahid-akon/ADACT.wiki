@@ -1,7 +1,7 @@
 # API Documentation
 
 ### `GET: /api/projects/{project_ids}`
-Get all projects info, the info of the requested IDs or just the info of the last project
+Get metadata of all projects or of the requested project IDs
 
 #### _Parameters:_
 - `project_ids` : (*optional*) A comma separated list of project IDs (omitting this parameter returns the info of all the projects)
@@ -14,7 +14,10 @@ Get all projects info, the info of the requested IDs or just the info of the las
 - `projects[].id` : (`Integer`) Project ID
 - `projects[].name` : (`String`) Project name
 - `projects[].date_created` : (`String`) Data time in GMT (format: `YYYY-MM-DD HH:II:SS`)
-- `projects[].editable` : (`Boolean`) Whether the project is editable or not
+- `projects[].editable` : (`Boolean`) Whether the project is editable
+- `projects[].success` : (`Boolean`) Whether the project is successfully executed
+- `projects[].failed` : (`Boolean`) Whether the project is failed
+- `projects[].cancelled` : (`Boolean`) Whether the project is cancelled
 - `projects[].pending` : (`Boolean`) Whether the project is a pending project or not (To get current status of a pending status, use `GET: /api/projects/status/{project_ids}`)
 
 *NOTE: If `project_ids` is set, only the existing IDs will be returned and any non-existent ID will be ignored.*
