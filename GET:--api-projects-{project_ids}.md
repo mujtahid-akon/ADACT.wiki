@@ -18,7 +18,7 @@ Get metadata of all projects or of the requested project IDs
 - `projects[].success` : (`Boolean`) Whether the project is successfully executed
 - `projects[].failed` : (`Boolean`) Whether the project is failed
 - `projects[].cancelled` : (`Boolean`) Whether the project is cancelled
-- `projects[].pending` : (`Boolean`) Whether the project is a pending project or not (To get current status of a pending status, use `GET: /api/projects/status/{project_ids}`)
+- `projects[].pending` : (`Boolean`) Whether the project is a pending project or not (To get current status of a pending status, use [`GET: /api/projects/status/{project_ids}`](./GET:--api-projects-status-%7Bproject_ids%7D))
 
 *NOTE: If `project_ids` is set, only the existing IDs will be returned and any non-existent ID will be ignored.*
 > To get details of a project, use [`GET: /api/projects/details/{project_id}`](./GET:--api-projects-details-%7Bproject_id%7D)
