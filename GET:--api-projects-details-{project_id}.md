@@ -4,7 +4,7 @@
 Get the details of a project
 
 #### _Parameters:_
-- `project_id` : The project ID which details is requested
+- `project_id` : The project ID whose details is requested
 
 #### _Status Codes:_
 - `200` : Success
