@@ -21,7 +21,7 @@ The format of a single project (ie. JSON object) is like the following: (possibl
 - `type` : (`String`) [`file`|`accn_gin`] Whether you are providing uploaded files or just the ACCN/GIN
 - `file_id` : (`String`) The file id that is received from the [`POST: /api/projects/upload`](./POST:--api-projects-upload), optional for the `type` `accn_gin` and required for the `type` `file`
 - `data[]` : (`Array`) Sequence data
-    - `data[].id` : (`Integer`|`String`) ACCN/GIN number for `type` `accn_gin` and the unique ID that is got from the [`POST: /api/projects/upload`](./POST:--api-projects-upload) for the `type` `file`
+    - `data[].id` : (`Integer`|`String`) ACCN/GIN number for `type` `accn_gin` and the unique ID (ie. `data[].id`) got from the [`POST: /api/projects/upload`](./POST:--api-projects-upload) request for the `type` `file`
     - `data[].id_type` : (`String`) [`protein`|`nucleotide`|`file`] What kind of ID is provided, this can be detected using the NCBI's website (or API)
     - `data[].title` : (`String`) Title/Header, it's not mandatory to respect the default header for `type` file where the header is got from the server side. Custom header/title can be used
     - `data[].type` : (`String`) [`gin`|`accn`|`file`] Whether the supplied sequence is ACCN/GIN or file
