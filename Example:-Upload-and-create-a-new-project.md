@@ -1,5 +1,3 @@
-# Example: Upload and create a new project
-
 ## Upload a file
 URL with method: `POST`: `/api/projects/upload`
 
