@@ -80,12 +80,13 @@ The format of a single project (ie. JSON object) is like the following: (possibl
 
 The above JSON object *must* be inside a JSON array even if only a single project is requested to be created.
 
-> For your own convenience, use unique names in each request to distinguish one project from the others. However, this does not imply that the project name is unique, ie. user can have multiple projects with the same name.
+> For your own convenience, use unique names in each request to distinguish one project from the others. However, this does not imply that the project name is unique, ie. a user can have multiple projects with the same name.
 
 #### _Parameters:_ none
 
 #### _Status Codes:_
 - `200` : Success
+- `400` : Bad request
 - `403` : Not logged in
 
 #### _Output:_
