@@ -5,18 +5,18 @@ Create new projects
 
 - The request will be in JSON format as described below and can be either text or file contents (but NOT a file)
 - Multiple projects can be created at the same time (which are to be in a JSON text)
-- Only 5 (five) projects is allowed per request. If the JSON text contains more than 5 projects, only 5 projects will be created and others will simply be ignored
+- Only 5 (five) projects are allowed per request. If the JSON text contains more than 5 projects, only 5 projects will be created and others will simply be ignored
 
 #### _JSON format:_
 The format of a single project (ie. JSON object) is like the following: (possible values are inside the square bracket, separated by a pipe sign)
 
 - `project_name` : (`String`) Name of the project
-- `aw_type` : (`String`) [`MAW`|`RAW`] Absent word type. `MAW` stands for Minimal Absent Words and `RAW` stands for Relative Absent Words
+- `aw_type` : (`String`) [`maw`|`raw`] Absent word type. `maw` stands for Minimal Absent Words and `raw` stands for Relative Absent Words
 - `kmer` : (`Object`) KMer object containing maximum and minimum values
     - `kmer.min` : (`Integer`)
     - `kmer.max` : (`Integer`)
 - `inversion` : (`Boolean`) Whether to use reverse complement or not
-- `dissimilarity_index` : (`String`) Dissimilarity index for either `MAW` or `RAW` based on the `aw_type` parameter. See the table below for a list of possible values
+- `dissimilarity_index` : (`String`) Dissimilarity index for either `maw` or `raw` based on the `aw_type` parameter. See the table below for a list of possible values
 - `sequence_type` : (`String`) [`nucleotide`|`protein`] DNA/RNA sequence type. In the web site there's a mechanism to detect this automatically for the given GIN/ACCN numbers. *Sequence type isn't checked on the server side!*
 - `type` : (`String`) [`file`|`accn_gin`] Whether you are providing uploaded files or just the ACCN/GIN
 - `file_id` : (`String`) The file id that is received from the [`POST: /api/projects/upload`](./POST:--api-projects-upload), optional for the `type` `accn_gin` and required for the `type` `file`
