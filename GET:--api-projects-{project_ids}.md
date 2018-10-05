@@ -14,6 +14,7 @@ Get metadata of all projects or of the requested project IDs
 - `projects[].id` : (`Integer`) Project ID
 - `projects[].name` : (`String`) Project name
 - `projects[].date_created` : (`String`) Data time in GMT (format: `YYYY-MM-DD HH:II:SS`)
+- `projects[].exec_duration` : (`Integer`) Execution time in seconds
 - `projects[].editable` : (`Boolean`) Whether the project is editable
 - `projects[].success` : (`Boolean`) Whether the project is successfully executed
 - `projects[].failed` : (`Boolean`) Whether the project is failed
