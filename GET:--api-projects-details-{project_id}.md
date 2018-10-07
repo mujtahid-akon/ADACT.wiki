@@ -15,13 +15,15 @@ Get the details of a project
 #### _Output:_
 - `project.config` : (`Object`|`null`) See the `JSON format` section of the [`PUT: /api/projects/new`](./PUT:--api-projects-new)
 - `project.meta_data` : (`Object`) Contains project meta data
+	- `date_created` : (`String`) Data time in GMT (format: `YYYY-MM-DD HH:II:SS`)
+	- `exec_duration` : (`Integer`) Execution time in seconds
     - `meta_data.success` : (`Boolean`) Whether the project execution was successful
     - `meta_data.editable` : (`Boolean`) Whether the project is editable
     - `meta_data.pending` : (`Boolean`) Whether the project is pending
     - `meta_data.cancelled` : (`Boolean`) Whether the project is cancelled
     - `meta_data.failed` : (`Boolean`) Whether the project is failed
 - `project.result`: (`Object`|`null`) Contains the results prior to execution
-    - `result.distance_matrix` : (`Array`|`null`) In order to make things easier, distance matrix is pre-formatted with species names in the first row and first column. 
+    - `result.distance_matrix` : (`Array`|`null`) In order to make things easier, the distance matrix is pre-formatted with species names in the first row and first column. 
 
         ```json
         [
@@ -144,5 +146,5 @@ Get the details of a project
                                                 silkworm
         ```
 
-*NOTE: The `project.result` is set to `null` if the project is not successful. Also, `project.config` is set to `null` if project is cancelled and isn't reversible.*
+*NOTE: The `project.result` is set to `null` if the project is not successful. Also, `project.config` is set to `null` if the project is cancelled and isn't reversible.*
 > If a project is pending, use [`GET: /api/projects/status/{project_ids}`](./GET:--api-projects-status-%7Bproject_ids%7D) to get the current status of the project.
