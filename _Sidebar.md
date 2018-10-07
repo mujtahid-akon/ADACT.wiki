@@ -14,5 +14,4 @@
   - [`PUT: /api/projects/new`](./PUT:--api-projects-new)
   - [`PATCH: /api/projects/edit/{project_id}`](./PATCH:--api-projects-edit-%7Bproject_id%7D)
   - [`GET: /api/projects/details/{project_id}`](./GET:--api-projects-details-%7Bproject_id%7D)
-* Examples
-  - [Upload and create a new project](./Example:-Upload-and-create-a-new-project)
+* [Examples](/mujtahid-akon/ADACT/tree/development/API%20Examples)
