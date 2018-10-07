@@ -15,8 +15,8 @@ Get the details of a project
 #### _Output:_
 - `project.config` : (`Object`|`null`) See the `JSON format` section of the [`PUT: /api/projects/new`](./PUT:--api-projects-new)
 - `project.meta_data` : (`Object`) Contains project meta data
-	- `date_created` : (`String`) Data time in GMT (format: `YYYY-MM-DD HH:II:SS`)
-	- `exec_duration` : (`Integer`) Execution time in seconds
+	- `meta_data.date_created` : (`String`) Data time in GMT (format: `YYYY-MM-DD HH:II:SS`)
+	- `meta_data.exec_duration` : (`Integer`) Execution time in seconds
     - `meta_data.success` : (`Boolean`) Whether the project execution was successful
     - `meta_data.editable` : (`Boolean`) Whether the project is editable
     - `meta_data.pending` : (`Boolean`) Whether the project is pending
