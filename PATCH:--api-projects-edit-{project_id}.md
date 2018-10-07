@@ -9,7 +9,7 @@ Edit an editable project
 
 #### _JSON Format:_
 A json object should contain the following attributes: (For more info, see [`PUT: /api/projects/new`](./PUT:--api-projects-new#json-format))
-- `aw_type` : (`String`) [`MAW`|`RAW`] Absent word type.
+- `aw_type` : (`String`) [`maw`|`raw`] Absent word type.
 - `kmer` : (`Object`) KMer object containing maximum and minimum values
     - `kmer.min` : (`Integer`)
     - `kmer.max` : (`Integer`)
