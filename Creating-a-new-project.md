@@ -34,7 +34,7 @@ MAW stands for Minimal Absent Word
 RAW stands for Relative Absent Word
 
 ## k-mer Size
-k-mer is a hyperparameter to determine MAWs & RAWs which should be adjusted experimentally. There are no absolute fixed values for min or max k-mer sizes. According to the study by [Aurell et al.](https://doi.org/10.1088/1478-3975/13/2/026004 ), as k-mer size increases, the number of maws increases until it reaches a maximum value after which this number starts to decay slowly. Most of the cases, this minimum k-mer value stays at nearly 5 & the maximum value after which the number of MAWs decays significantly is nearly 25. That is why we set the min & max values as 5 & 25 respectively by default. It can be inferred that, with the growth of the input sequence, max k-mer value should also be increased.
+k-mer is a hyperparameter that determines the length of absent words that would be used in the analysis and should be adjusted experimentally. There are no absolute fixed values for min or max k-mer sizes. According to the study by [Aurell et al.](https://doi.org/10.1088/1478-3975/13/2/026004 ), as k-mer size increases, the number of maws increases until it reaches a maximum value after which this number starts to decay slowly. Most of the cases, this minimum k-mer value stays at nearly 5 & the maximum value after which the number of MAWs decays significantly is nearly 25. That is why we set the min & max values as 5 & 25 respectively by default. It can be inferred that, with the growth of the input sequence, max k-mer value should also be increased.
 
 Note that k-mer sizes are not checked on the server-side. Invalid k-mer sizes may generate invalid phylogenetic trees.
 
