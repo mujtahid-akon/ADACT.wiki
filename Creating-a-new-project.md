@@ -17,29 +17,29 @@ Either a FASTA file (containing multiple FASTA sequences) or a Zip file (contain
 ### Accession/GI numbers
 Input Accession or GI numbers instead of uploading FASTA files. The Accession or GI numbers should be separated by commas. Also, they can be mixed. The restrictions stated in the previous section are also applied here.
 ### Input sequence
-Directly input protein/nucleotide sequence instead of uploading a file or inserting ACCNs or GI numbers. The restrictions stated above are also applicable for this.
+Directly input protein/nucleotide sequence instead of uploading a file or inserting ACCNs or GI numbers. The restrictions stated above are also applicable to this.
 
 ## Using short names
 After uploading a file (if you choose to upload file) or pressing the **Analyze** button (in other cases), you'll see something like this if the process was successful:
 
 ![Using short names](https://i.imgur.com/DF24pF6.png)
 
-The first column is the unique identifier of each FASTA sequence within the project. The second column is either the header (the information taken from the header section of the FASTA sequence) or a title (fetched from NCBI's database). The third column is called short name. Short name will appear everywhere in the project as it helps you to quickly understand the purpose of a sequence as well as avoid clutter (for instance, when displaying trees).
+The first column is the unique identifier of each FASTA sequence within the project. The second column is either the header (the information taken from the header section of the FASTA sequence) or a title (fetched from NCBI's database). The third column is called the short name. Short names will appear everywhere in the project as it helps you to quickly understand the purpose of a sequence as well as avoid clutter (for instance, when displaying trees).
 
 ## Absent Word Type
-You can choose between to absent word types.
+You can choose either of the two absent word types.
 ### MAW
 MAW stands for Minimal Absent Word
 ### RAW
 RAW stands for Relative Absent Word
 
-## K-mer Size
-K-mer is a hyperparameter to determine MAWs & RAWs which should be adjusted experimentally. There are no absolute fixed values for min or max K-mer sizes. According to the study by [Aurell et al.](https://doi.org/10.1088/1478-3975/13/2/026004 ), as k-mer size increases, the number of maws increases until it reaches a maximum value after which this number starts to decay slowly. Most of the cases, this minimum k-mer value stays at nearly 5 & the maximum value after which the number of MAWs decays significantly is nearly 25. That is why we set the min & max values as 5 & 25 respectively by default. It can be inferred that, with the growth of the input sequence, max k-mer value should also be increased.
+## k-mer Size
+k-mer is a hyperparameter to determine MAWs & RAWs which should be adjusted experimentally. There are no absolute fixed values for min or max k-mer sizes. According to the study by [Aurell et al.](https://doi.org/10.1088/1478-3975/13/2/026004 ), as k-mer size increases, the number of maws increases until it reaches a maximum value after which this number starts to decay slowly. Most of the cases, this minimum k-mer value stays at nearly 5 & the maximum value after which the number of MAWs decays significantly is nearly 25. That is why we set the min & max values as 5 & 25 respectively by default. It can be inferred that, with the growth of the input sequence, max k-mer value should also be increased.
 
-Note that k-mer sizes are not checked on the server side. Invalid k-mer sizes may generate invalid phylogenetic trees.
+Note that k-mer sizes are not checked on the server-side. Invalid k-mer sizes may generate invalid phylogenetic trees.
 
 ## Sequence Type
-This indicates what type of sequences you are analyzing. When GI/Accession numbers are provided as input, sequence type is generated automatically. In other cases, you'll have to specify it explicitly.
+This indicates what type of sequences you are analyzing. When GI/Accession numbers are provided as input, sequence types are generated automatically. In other cases, you'll have to specify it explicitly.
 
 ### Nucleotide
 Input sequences are nucleotide
@@ -47,7 +47,7 @@ Input sequences are nucleotide
 Input sequences are protein
 
 ## Reverse Complement
-Reverse complement can be used if necessary. This option is available only when the sequence type is nucleotide.
+Reverse complement can be used if necessary. This option is available only when the sequence type is a nucleotide.
 
 ## Dissimilarity Index
 Specify which dissimilarity index to be used. The possible values are:
