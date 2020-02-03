@@ -2,7 +2,7 @@
 
 Click the **New Project** button at the right side of the logo on the top of the website to start creating a new project. After clicking that button, you'll see a page like the following (the header and the footer removed):
 
-![ADACT: New Project Page](https://i.imgur.com/rPWTh05.png)
+![ADACT: New Project Page](https://i.imgur.com/oNtUVoj.png)
 
 ### Working with the examples
 Before creating a new project, you can try the examples first. The third line (just below the "New Project" title and the red message) contains two buttons namely **Example 1** and **Example 2**. Clicking any one of them will load the respective example (ie. fill out all the necessary fields). You can simply click **Run** to see the results.
@@ -22,9 +22,9 @@ Directly input protein/nucleotide sequence instead of uploading a file or insert
 ## Using short names
 After uploading a file (if you choose to upload file) or pressing the **Analyze** button (in other cases), you'll see something like this if the process was successful:
 
-![Using short names](https://i.imgur.com/DF24pF6.png)
+![Using short names](https://i.imgur.com/ueDquRt.png)
 
-The first column is the unique identifier of each FASTA sequence within the project. The second column is either the header (the information taken from the header section of the FASTA sequence) or a title (fetched from NCBI's database). The third column is called the short name. Short names will appear everywhere in the project as it helps you to quickly understand the purpose of a sequence as well as avoid clutter (for instance, when displaying trees).
+The first column is the unique identifier of each FASTA sequence within the project. The second column is either the header (the information taken from the header section of the FASTA sequence) or a title (fetched from NCBI's database). The third column is called the short name. Short names are used throughout the project as they can help you understand the purpose of a sequence very quickly as well as to avoid clutter (for instance, they can greatly increase readability when displaying as a tree).
 
 ## Absent Word Type
 You can choose either of the two absent word types.
