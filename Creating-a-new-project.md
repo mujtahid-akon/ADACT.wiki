@@ -33,10 +33,10 @@ MAW stands for Minimal Absent Word
 ### RAW
 RAW stands for Relative Absent Word
 
-## k-mer Size
-k-mer is a hyperparameter that determines the length of absent words that would be used in the analysis and should be adjusted experimentally. There are no absolute fixed values for min or max k-mer sizes. According to the study by [Aurell et al.](https://doi.org/10.1088/1478-3975/13/2/026004 ), as k-mer size increases, the number of maws increases until it reaches a maximum value after which this number starts to decay slowly. Most of the cases, this minimum k-mer value stays at nearly 5 & the maximum value after which the number of MAWs decays significantly is nearly 25. That is why we set the min & max values as 5 & 25 respectively by default. It can be inferred that, with the growth of the input sequence, max k-mer value should also be increased.
+## _k_-mer Size
+_k_-mer is a hyperparameter that determines the length of absent words that would be used in the analysis and should be adjusted experimentally. There are no absolute fixed values for min or max _k_-mer sizes. According to the study by [Aurell et al.](https://doi.org/10.1088/1478-3975/13/2/026004 ), as _k_-mer size increases, the number of maws increases until it reaches a maximum value after which this number starts to decay slowly. Most of the cases, this minimum _k_-mer value stays at nearly 5 & the maximum value after which the number of MAWs decays significantly is nearly 25. That is why we set the min & max values as 5 & 25 respectively by default. It can be inferred that, with the growth of the input sequence, max _k_-mer value should also be increased.
 
-Note that k-mer sizes are not checked on the server-side. Invalid k-mer sizes may generate invalid phylogenetic trees.
+Note that _k_-mer sizes are not checked on the server-side. Invalid _k_-mer sizes may generate invalid phylogenetic trees.
 
 ## Sequence Type
 This indicates what type of sequences you are analyzing. When GI/Accession numbers are provided as input, sequence types are generated automatically. In other cases, you'll have to specify it explicitly.
